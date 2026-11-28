@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-28T19:00:11.742175-03:00",
+  "coletado_em": "2026-11-28T20:00:14.570728-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
     "total_com_problema": 1,
@@ -14,7 +14,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T18:58:14.038139-03:00",
+      "verificado_em": "2026-11-28T19:58:16.683597-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -27,7 +27,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-28T18:59:37",
+      "verificado_em": "2026-11-28T20:00:10",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -38,7 +38,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-28T18:59:37",
+      "verificado_em": "2026-11-28T20:00:10",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -49,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-28T18:59:37",
+      "verificado_em": "2026-11-28T20:00:10",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +60,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T18:58:14.078977-03:00",
+      "verificado_em": "2026-11-28T19:58:16.766276-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -71,7 +71,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T18:58:14.105650-03:00",
+      "verificado_em": "2026-11-28T19:58:16.815516-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -82,7 +82,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-11-28T18:58:14.008839-03:00",
+      "verificado_em": "2026-11-28T19:58:16.639613-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -93,7 +93,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T18:58:14.018409-03:00",
+      "verificado_em": "2026-11-28T19:58:16.659835-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +104,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T18:58:14.136700-03:00",
+      "verificado_em": "2026-11-28T19:58:16.850849-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +115,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T18:58:14.174627-03:00",
+      "verificado_em": "2026-11-28T19:58:16.887830-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +126,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-28T19:00:12",
+      "verificado_em": "2026-11-28T20:00:14",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T18:58:14.051642-03:00",
+      "verificado_em": "2026-11-28T19:58:16.698026-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T18:58:14.064917-03:00",
+      "verificado_em": "2026-11-28T19:58:16.714247-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -159,7 +159,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-28T19:00:18",
+      "verificado_em": "2026-11-28T20:00:10",
       "emoji": "🟢",
       "fonte": "Painel TIC Trens"
     }

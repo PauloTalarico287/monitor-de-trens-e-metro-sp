@@ -1,31 +1,42 @@
 {
-  "coletado_em": "2026-11-28T23:00:12.746654-03:00",
+  "coletado_em": "2026-11-29T05:00:15.014286-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
-    "total_com_problema": 3,
-    "total_normal": 11,
-    "territorios_com_alerta": 4
+    "total_com_problema": 4,
+    "total_normal": 10,
+    "territorios_com_alerta": 3
   },
   "problemas": [
     {
-      "linha_cor": "DIAMANTE",
-      "linha_numero": 8,
-      "linha_nome": "Linha 8-Diamante",
+      "linha_cor": "VERMELHA",
+      "linha_numero": 3,
+      "linha_nome": "Linha 3-Vermelha",
+      "operadora": "Metro SP",
+      "status": "Paralisada: Linha 3 - Vermelha com a circulação paralisada devido a testes no sistema de controle. Implantado PAESE com ônibus gratuitos atendendo todas as estações.",
+      "operacao_normal": null,
+      "verificado_em": "2026-11-29T05:00:08",
+      "emoji": "🔴",
+      "fonte": "App CPTM"
+    },
+    {
+      "linha_cor": "LILAS",
+      "linha_numero": 5,
+      "linha_nome": "Linha 5-Lilas",
       "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 8-Diamante circulam com maiores intervalos entre as estações Júlio Prestes e Itapevi. Os clientes que desejam a transferência para a Linha 9-Esmeralda, devem desembarcar na estação Presidente Altino.",
+      "status": " Devido à instalação de tecnologia 5G, a Linha 5-Lilás opera em via única entre as estações AACD-Servidor e Chácara Klabin, com intervalos médios de 20 minutos no trecho. Ônibus da operação PAESE foram acionados para auxiliar na demanda de clientes.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T22:58:00.935798-03:00",
+      "verificado_em": "2026-11-29T04:53:53.567939-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
     {
-      "linha_cor": "ESMERALDA",
-      "linha_numero": 9,
-      "linha_nome": "Linha 9-Esmeralda",
-      "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 9-Esmeralda circulam com maiores intervalos entre as estações Varginha e Presidente Altino. Os clientes que desejam seguir até a estação Osasco, devem utilizar a transferência para a linha 8-Diamante.",
+      "linha_cor": "RUBI",
+      "linha_numero": 7,
+      "linha_nome": "Linha 7-Rubi",
+      "operadora": "TIC Trens",
+      "status": "Para obras de modernização, os trens circulam por via única em Franco da Rocha, com embarque e desembarque na mesma plataforma. Transferência necessária em Francisco Morato para seguir viagem nos dois sentidos.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T22:58:00.945323-03:00",
+      "verificado_em": "2026-11-29T04:53:53.233314-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -36,7 +47,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T22:58:00.859328-03:00",
+      "verificado_em": "2026-11-29T04:53:53.331426-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -49,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-28T23:00:03",
+      "verificado_em": "2026-11-29T05:00:08",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,18 +71,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-28T23:00:03",
-      "emoji": "🟢",
-      "fonte": "App CPTM"
-    },
-    {
-      "linha_cor": "VERMELHA",
-      "linha_numero": 3,
-      "linha_nome": "Linha 3-Vermelha",
-      "operadora": "Metro SP",
-      "status": "Operação Normal",
-      "operacao_normal": null,
-      "verificado_em": "2026-11-28T23:00:03",
+      "verificado_em": "2026-11-29T05:00:08",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -82,18 +82,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T22:58:00.912408-03:00",
-      "emoji": "🟢",
-      "fonte": "API ARTESP"
-    },
-    {
-      "linha_cor": "LILAS",
-      "linha_numero": 5,
-      "linha_nome": "Linha 5-Lilas",
-      "operadora": "ViaMobilidade",
-      "status": "Operação Normal",
-      "operacao_normal": true,
-      "verificado_em": "2026-11-28T22:58:00.924645-03:00",
+      "verificado_em": "2026-11-29T04:53:53.493289-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,18 +93,29 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-11-28T22:58:00.807492-03:00",
+      "verificado_em": "2026-11-29T04:53:53.194651-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
     {
-      "linha_cor": "RUBI",
-      "linha_numero": 7,
-      "linha_nome": "Linha 7-Rubi",
-      "operadora": "TIC Trens",
-      "status": "Linha opera normalmente em toda sua extensão.",
+      "linha_cor": "DIAMANTE",
+      "linha_numero": 8,
+      "linha_nome": "Linha 8-Diamante",
+      "operadora": "ViaMobilidade",
+      "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T22:58:00.835985-03:00",
+      "verificado_em": "2026-11-29T04:53:53.625492-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
+    },
+    {
+      "linha_cor": "ESMERALDA",
+      "linha_numero": 9,
+      "linha_nome": "Linha 9-Esmeralda",
+      "operadora": "ViaMobilidade",
+      "status": "Operação Normal",
+      "operacao_normal": true,
+      "verificado_em": "2026-11-29T04:53:53.716121-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +126,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-28T23:00:14",
+      "verificado_em": "2026-11-29T05:00:14",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T22:58:00.885341-03:00",
+      "verificado_em": "2026-11-29T04:53:53.413815-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-28T22:58:00.896353-03:00",
+      "verificado_em": "2026-11-29T04:53:53.456064-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -159,34 +159,26 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-28T23:00:03",
+      "verificado_em": "2026-11-29T05:00:23",
       "emoji": "🟢",
       "fonte": "Painel TIC Trens"
     }
   ],
   "alertas_territorios": [
     {
-      "territorio": "Osasco",
-      "linha_nome": "Linha 8-Diamante",
-      "linha_cor": "DIAMANTE",
+      "territorio": "Capao Redondo",
+      "linha_nome": "Linha 5-Lilas",
+      "linha_cor": "LILAS",
       "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 8-Diamante circulam com maiores intervalos entre as estações Júlio Prestes e Itapevi. Os clientes que desejam a transferência para a Linha 9-Esmeralda, devem desembarcar na estação Presidente Altino.",
+      "status": " Devido à instalação de tecnologia 5G, a Linha 5-Lilás opera em via única entre as estações AACD-Servidor e Chácara Klabin, com intervalos médios de 20 minutos no trecho. Ônibus da operação PAESE foram acionados para auxiliar na demanda de clientes.",
       "emoji": "🟡"
     },
     {
-      "territorio": "Osasco",
-      "linha_nome": "Linha 9-Esmeralda",
-      "linha_cor": "ESMERALDA",
+      "territorio": "Paraisopolis",
+      "linha_nome": "Linha 5-Lilas",
+      "linha_cor": "LILAS",
       "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 9-Esmeralda circulam com maiores intervalos entre as estações Varginha e Presidente Altino. Os clientes que desejam seguir até a estação Osasco, devem utilizar a transferência para a linha 8-Diamante.",
-      "emoji": "🟡"
-    },
-    {
-      "territorio": "Grajau",
-      "linha_nome": "Linha 9-Esmeralda",
-      "linha_cor": "ESMERALDA",
-      "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 9-Esmeralda circulam com maiores intervalos entre as estações Varginha e Presidente Altino. Os clientes que desejam seguir até a estação Osasco, devem utilizar a transferência para a linha 8-Diamante.",
+      "status": " Devido à instalação de tecnologia 5G, a Linha 5-Lilás opera em via única entre as estações AACD-Servidor e Chácara Klabin, com intervalos médios de 20 minutos no trecho. Ônibus da operação PAESE foram acionados para auxiliar na demanda de clientes.",
       "emoji": "🟡"
     },
     {

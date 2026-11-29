@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-29T18:00:13.450150-03:00",
+  "coletado_em": "2026-11-29T19:00:13.297674-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
     "total_com_problema": 4,
@@ -14,7 +14,7 @@
       "operadora": "TIC Trens",
       "status": "Para obras de modernização, os trens circulam por via única em Franco da Rocha, com embarque e desembarque na mesma plataforma. Transferência necessária em Francisco Morato para seguir viagem nos dois sentidos.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T17:54:31.619775-03:00",
+      "verificado_em": "2026-11-29T18:54:34.902037-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -25,7 +25,7 @@
       "operadora": "ViaMobilidade",
       "status": "Devido à manutenção programada os trens da Linha 8-Diamante circulam com maiores intervalos entre as estações Júlio Prestes e Itapevi.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T17:54:31.777471-03:00",
+      "verificado_em": "2026-11-29T18:54:34.993322-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -36,7 +36,7 @@
       "operadora": "ViaMobilidade",
       "status": "Devido à manutenção programada os trens da Linha 9-Esmeralda circulam com maiores intervalos entre as estações Varginha e Osasco.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T17:54:31.804357-03:00",
+      "verificado_em": "2026-11-29T18:54:35.008231-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -47,7 +47,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T17:54:31.645835-03:00",
+      "verificado_em": "2026-11-29T18:54:34.919266-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -60,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T17:59:45",
+      "verificado_em": "2026-11-29T19:00:12",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +71,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T17:59:45",
+      "verificado_em": "2026-11-29T19:00:12",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -82,7 +82,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T17:59:45",
+      "verificado_em": "2026-11-29T19:00:12",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -93,7 +93,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T17:54:31.728369-03:00",
+      "verificado_em": "2026-11-29T18:54:34.971075-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +104,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T17:54:31.757956-03:00",
+      "verificado_em": "2026-11-29T18:54:34.980617-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +115,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-11-29T17:54:31.610049-03:00",
+      "verificado_em": "2026-11-29T18:54:34.888295-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +126,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T18:00:15",
+      "verificado_em": "2026-11-29T19:00:14",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T17:54:31.683221-03:00",
+      "verificado_em": "2026-11-29T18:54:34.933021-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T17:54:31.710453-03:00",
+      "verificado_em": "2026-11-29T18:54:34.954285-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -159,7 +159,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T18:00:13",
+      "verificado_em": "2026-11-29T19:00:12",
       "emoji": "🟢",
       "fonte": "Painel TIC Trens"
     }

@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-29T07:00:14.146071-03:00",
+  "coletado_em": "2026-11-29T08:00:14.136058-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
     "total_com_problema": 4,
@@ -14,7 +14,7 @@
       "operadora": "Metro SP",
       "status": "Paralisada: Linha 3 - Vermelha paralisada devido a testes no sistema de controle de trens. As estações de Barra Funda a Itaquera permanecerão fechadas da 01h00 às 10h00. Ônibus gratuitos atendem os passageiros.",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T07:00:34",
+      "verificado_em": "2026-11-29T07:59:39",
       "emoji": "🔴",
       "fonte": "App CPTM"
     },
@@ -25,7 +25,7 @@
       "operadora": "ViaMobilidade",
       "status": " Devido à instalação de tecnologia 5G, a Linha 5-Lilás opera em via única entre as estações AACD-Servidor e Chácara Klabin, com intervalos médios de 20 minutos no trecho. Ônibus da operação PAESE foram acionados para auxiliar na demanda de clientes.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T06:59:06.637372-03:00",
+      "verificado_em": "2026-11-29T07:59:00.146847-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -36,7 +36,7 @@
       "operadora": "TIC Trens",
       "status": "Para obras de modernização, os trens circulam por via única em Franco da Rocha, com embarque e desembarque na mesma plataforma. Transferência necessária em Francisco Morato para seguir viagem nos dois sentidos.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T06:59:06.426003-03:00",
+      "verificado_em": "2026-11-29T07:58:59.987210-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -47,7 +47,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T06:59:06.465551-03:00",
+      "verificado_em": "2026-11-29T07:59:00.020924-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -60,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T07:00:34",
+      "verificado_em": "2026-11-29T07:59:39",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +71,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T07:00:34",
+      "verificado_em": "2026-11-29T07:59:39",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -82,7 +82,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T06:59:06.610918-03:00",
+      "verificado_em": "2026-11-29T07:59:00.119967-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -93,7 +93,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-11-29T06:59:06.379153-03:00",
+      "verificado_em": "2026-11-29T07:58:59.958319-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +104,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T06:59:06.686451-03:00",
+      "verificado_em": "2026-11-29T07:59:00.181281-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +115,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T06:59:06.752956-03:00",
+      "verificado_em": "2026-11-29T07:59:00.197698-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +126,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T07:00:31",
+      "verificado_em": "2026-11-29T08:00:14",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T06:59:06.517011-03:00",
+      "verificado_em": "2026-11-29T07:59:00.071144-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T06:59:06.569715-03:00",
+      "verificado_em": "2026-11-29T07:59:00.105218-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -157,10 +157,11 @@
       "linha_numero": 15,
       "linha_nome": "Linha 15-Prata",
       "operadora": "Metro SP",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-11-29T08:00:19",
+      "emoji": "🟢",
+      "fonte": "Painel TIC Trens"
     }
   ],
   "alertas_territorios": [

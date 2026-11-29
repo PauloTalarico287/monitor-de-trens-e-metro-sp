@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-29T13:00:16.379505-03:00",
+  "coletado_em": "2026-11-29T14:00:14.729056-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
     "total_com_problema": 3,
@@ -25,7 +25,7 @@
       "operadora": "TIC Trens",
       "status": "Para obras de modernização, os trens circulam por via única em Franco da Rocha, com embarque e desembarque na mesma plataforma. Transferência necessária em Francisco Morato para seguir viagem nos dois sentidos.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T12:54:44.308888-03:00",
+      "verificado_em": "2026-11-29T13:54:42.049693-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -36,7 +36,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T12:54:44.342286-03:00",
+      "verificado_em": "2026-11-29T13:54:42.101670-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -49,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T13:00:07",
+      "verificado_em": "2026-11-29T14:00:21",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T13:00:07",
+      "verificado_em": "2026-11-29T14:00:21",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +71,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T13:00:07",
+      "verificado_em": "2026-11-29T14:00:21",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -93,7 +93,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-11-29T12:54:44.284494-03:00",
+      "verificado_em": "2026-11-29T13:54:42.000723-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +126,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T13:00:14",
+      "verificado_em": "2026-11-29T14:00:31",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T12:54:44.374617-03:00",
+      "verificado_em": "2026-11-29T13:54:42.136027-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T12:54:44.393400-03:00",
+      "verificado_em": "2026-11-29T13:54:42.166919-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },

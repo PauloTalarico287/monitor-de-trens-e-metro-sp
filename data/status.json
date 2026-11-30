@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-30T11:00:16.470735-03:00",
+  "coletado_em": "2026-11-30T12:00:11.836025-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
     "total_com_problema": 2,
@@ -14,7 +14,7 @@
       "operadora": "Linha Uni",
       "status": "Em funcionamento das 10h às 15h.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T10:58:00.944397-03:00",
+      "verificado_em": "2026-11-30T11:53:01.041419-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -25,7 +25,7 @@
       "operadora": "CPTM",
       "status": "Maiores intervalos entre as estações Itaim Paulista e Calmon Viana",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T10:58:01.011054-03:00",
+      "verificado_em": "2026-11-30T11:53:01.080105-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -38,7 +38,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-30T10:59:58",
+      "verificado_em": "2026-11-30T12:00:10",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -49,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-30T10:59:58",
+      "verificado_em": "2026-11-30T12:00:10",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-30T10:59:58",
+      "verificado_em": "2026-11-30T12:00:10",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +71,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T10:58:01.058711-03:00",
+      "verificado_em": "2026-11-30T11:53:01.110976-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -82,7 +82,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T10:58:01.081206-03:00",
+      "verificado_em": "2026-11-30T11:53:01.124905-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -93,7 +93,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T10:58:00.969970-03:00",
+      "verificado_em": "2026-11-30T11:53:01.053198-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +104,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T10:58:01.105532-03:00",
+      "verificado_em": "2026-11-30T11:53:01.139595-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +115,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T10:58:01.129233-03:00",
+      "verificado_em": "2026-11-30T11:53:01.158653-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +126,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-30T11:00:17",
+      "verificado_em": "2026-11-30T12:00:13",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T10:58:00.994378-03:00",
+      "verificado_em": "2026-11-30T11:53:01.065576-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T10:58:01.037077-03:00",
+      "verificado_em": "2026-11-30T11:53:01.096054-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -157,10 +157,11 @@
       "linha_numero": 15,
       "linha_nome": "Linha 15-Prata",
       "operadora": "Metro SP",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-11-30T12:00:10",
+      "emoji": "🟢",
+      "fonte": "Painel TIC Trens"
     }
   ],
   "alertas_territorios": [

@@ -1,12 +1,35 @@
 {
-  "coletado_em": "2026-11-30T10:00:14.289190-03:00",
+  "coletado_em": "2026-11-30T11:00:16.470735-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
-    "total_com_problema": 0,
-    "total_normal": 14,
-    "territorios_com_alerta": 0
+    "total_com_problema": 2,
+    "total_normal": 12,
+    "territorios_com_alerta": 1
   },
-  "problemas": [],
+  "problemas": [
+    {
+      "linha_cor": "LARANJA",
+      "linha_numero": 6,
+      "linha_nome": "Linha 6-Laranja",
+      "operadora": "Linha Uni",
+      "status": "Em funcionamento das 10h às 15h.",
+      "operacao_normal": true,
+      "verificado_em": "2026-11-30T10:58:00.944397-03:00",
+      "emoji": "🟡",
+      "fonte": "API ARTESP"
+    },
+    {
+      "linha_cor": "SAFIRA",
+      "linha_numero": 12,
+      "linha_nome": "Linha 12-Safira",
+      "operadora": "CPTM",
+      "status": "Maiores intervalos entre as estações Itaim Paulista e Calmon Viana",
+      "operacao_normal": true,
+      "verificado_em": "2026-11-30T10:58:01.011054-03:00",
+      "emoji": "🟡",
+      "fonte": "API ARTESP"
+    }
+  ],
   "normais": [
     {
       "linha_cor": "AZUL",
@@ -15,7 +38,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-30T09:59:51",
+      "verificado_em": "2026-11-30T10:59:58",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -26,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-30T09:59:51",
+      "verificado_em": "2026-11-30T10:59:58",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -37,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-30T09:59:51",
+      "verificado_em": "2026-11-30T10:59:58",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -48,7 +71,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T09:53:02.288046-03:00",
+      "verificado_em": "2026-11-30T10:58:01.058711-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -59,18 +82,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T09:53:02.305147-03:00",
-      "emoji": "🟢",
-      "fonte": "API ARTESP"
-    },
-    {
-      "linha_cor": "LARANJA",
-      "linha_numero": 6,
-      "linha_nome": "Linha 6-Laranja",
-      "operadora": "Linha Uni",
-      "status": "Operação Encerrada",
-      "operacao_normal": false,
-      "verificado_em": "2026-11-30T09:53:02.221566-03:00",
+      "verificado_em": "2026-11-30T10:58:01.081206-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -81,7 +93,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T09:53:02.232681-03:00",
+      "verificado_em": "2026-11-30T10:58:00.969970-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -92,7 +104,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T09:53:02.326600-03:00",
+      "verificado_em": "2026-11-30T10:58:01.105532-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -103,7 +115,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T09:53:02.338106-03:00",
+      "verificado_em": "2026-11-30T10:58:01.129233-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -114,7 +126,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-30T10:00:16",
+      "verificado_em": "2026-11-30T11:00:17",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -125,18 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T09:53:02.243756-03:00",
-      "emoji": "🟢",
-      "fonte": "API ARTESP"
-    },
-    {
-      "linha_cor": "SAFIRA",
-      "linha_numero": 12,
-      "linha_nome": "Linha 12-Safira",
-      "operadora": "CPTM",
-      "status": "Operação Normal",
-      "operacao_normal": true,
-      "verificado_em": "2026-11-30T09:53:02.257684-03:00",
+      "verificado_em": "2026-11-30T10:58:00.994378-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -147,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-30T09:53:02.272906-03:00",
+      "verificado_em": "2026-11-30T10:58:01.037077-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -156,13 +157,21 @@
       "linha_numero": 15,
       "linha_nome": "Linha 15-Prata",
       "operadora": "Metro SP",
-      "status": "Operação Normal",
+      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
       "operacao_normal": null,
-      "verificado_em": "2026-11-30T09:59:51",
-      "emoji": "🟢",
-      "fonte": "Painel TIC Trens"
+      "emoji": "⚪",
+      "fonte": "sem retorno da API"
     }
   ],
-  "alertas_territorios": [],
+  "alertas_territorios": [
+    {
+      "territorio": "Itaim Paulista",
+      "linha_nome": "Linha 12-Safira",
+      "linha_cor": "SAFIRA",
+      "operadora": "CPTM",
+      "status": "Maiores intervalos entre as estações Itaim Paulista e Calmon Viana",
+      "emoji": "🟡"
+    }
+  ],
   "ausentes_api": []
 }

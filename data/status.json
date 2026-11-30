@@ -1,46 +1,12 @@
 {
-  "coletado_em": "2026-11-29T23:00:15.684740-03:00",
+  "coletado_em": "2026-11-30T05:00:19.078226-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
-    "total_com_problema": 3,
-    "total_normal": 11,
-    "territorios_com_alerta": 3
+    "total_com_problema": 0,
+    "total_normal": 14,
+    "territorios_com_alerta": 0
   },
-  "problemas": [
-    {
-      "linha_cor": "RUBI",
-      "linha_numero": 7,
-      "linha_nome": "Linha 7-Rubi",
-      "operadora": "TIC Trens",
-      "status": "Para obras de modernização, os trens circulam por via única em Franco da Rocha, com embarque e desembarque na mesma plataforma. Transferência necessária em Francisco Morato para seguir viagem nos dois sentidos.",
-      "operacao_normal": true,
-      "verificado_em": "2026-11-29T22:59:55.071187-03:00",
-      "emoji": "🟡",
-      "fonte": "API ARTESP"
-    },
-    {
-      "linha_cor": "DIAMANTE",
-      "linha_numero": 8,
-      "linha_nome": "Linha 8-Diamante",
-      "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 8-Diamante circulam com maiores intervalos entre as estações Júlio Prestes e Itapevi. Os clientes que desejam a transferência para a Linha 9-Esmeralda, devem desembarcar na estação Presidente Altino.",
-      "operacao_normal": true,
-      "verificado_em": "2026-11-29T22:59:55.225702-03:00",
-      "emoji": "🟡",
-      "fonte": "API ARTESP"
-    },
-    {
-      "linha_cor": "ESMERALDA",
-      "linha_numero": 9,
-      "linha_nome": "Linha 9-Esmeralda",
-      "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 9-Esmeralda circulam com maiores intervalos entre as estações Varginha e Presidente Altino. Os clientes que desejam seguir até a estação Osasco, devem utilizar a transferência para a linha 8-Diamante.",
-      "operacao_normal": true,
-      "verificado_em": "2026-11-29T22:59:55.241909-03:00",
-      "emoji": "🟡",
-      "fonte": "API ARTESP"
-    }
-  ],
+  "problemas": [],
   "normais": [
     {
       "linha_cor": "AZUL",
@@ -49,7 +15,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T22:59:41",
+      "verificado_em": "2026-11-30T04:59:47",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +26,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T22:59:41",
+      "verificado_em": "2026-11-30T04:59:47",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +37,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T22:59:41",
+      "verificado_em": "2026-11-30T04:59:47",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -82,7 +48,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T22:59:55.170285-03:00",
+      "verificado_em": "2026-11-30T04:55:19.986575-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -93,7 +59,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T22:59:55.203763-03:00",
+      "verificado_em": "2026-11-30T04:55:20.051643-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +70,40 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-11-29T22:59:55.051419-03:00",
+      "verificado_em": "2026-11-30T04:55:19.706810-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
+    },
+    {
+      "linha_cor": "RUBI",
+      "linha_numero": 7,
+      "linha_nome": "Linha 7-Rubi",
+      "operadora": "TIC Trens",
+      "status": "Linha opera normalmente em toda sua extensão.",
+      "operacao_normal": true,
+      "verificado_em": "2026-11-30T04:55:19.735417-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
+    },
+    {
+      "linha_cor": "DIAMANTE",
+      "linha_numero": 8,
+      "linha_nome": "Linha 8-Diamante",
+      "operadora": "ViaMobilidade",
+      "status": "Operação Normal",
+      "operacao_normal": true,
+      "verificado_em": "2026-11-30T04:55:20.120499-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
+    },
+    {
+      "linha_cor": "ESMERALDA",
+      "linha_numero": 9,
+      "linha_nome": "Linha 9-Esmeralda",
+      "operadora": "ViaMobilidade",
+      "status": "Operação Normal",
+      "operacao_normal": true,
+      "verificado_em": "2026-11-30T04:55:20.188321-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +114,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T23:00:14",
+      "verificado_em": "2026-11-30T05:00:14",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -126,7 +125,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T22:59:55.108857-03:00",
+      "verificado_em": "2026-11-30T04:55:19.838602-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -137,7 +136,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T22:59:55.133042-03:00",
+      "verificado_em": "2026-11-30T04:55:19.877502-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +147,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T22:59:55.154566-03:00",
+      "verificado_em": "2026-11-30T04:55:19.934045-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -159,36 +158,11 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T23:00:21",
+      "verificado_em": "2026-11-30T05:00:10",
       "emoji": "🟢",
       "fonte": "Painel TIC Trens"
     }
   ],
-  "alertas_territorios": [
-    {
-      "territorio": "Osasco",
-      "linha_nome": "Linha 8-Diamante",
-      "linha_cor": "DIAMANTE",
-      "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 8-Diamante circulam com maiores intervalos entre as estações Júlio Prestes e Itapevi. Os clientes que desejam a transferência para a Linha 9-Esmeralda, devem desembarcar na estação Presidente Altino.",
-      "emoji": "🟡"
-    },
-    {
-      "territorio": "Osasco",
-      "linha_nome": "Linha 9-Esmeralda",
-      "linha_cor": "ESMERALDA",
-      "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 9-Esmeralda circulam com maiores intervalos entre as estações Varginha e Presidente Altino. Os clientes que desejam seguir até a estação Osasco, devem utilizar a transferência para a linha 8-Diamante.",
-      "emoji": "🟡"
-    },
-    {
-      "territorio": "Grajau",
-      "linha_nome": "Linha 9-Esmeralda",
-      "linha_cor": "ESMERALDA",
-      "operadora": "ViaMobilidade",
-      "status": "Devido à atividade de manutenção programada, os trens da Linha 9-Esmeralda circulam com maiores intervalos entre as estações Varginha e Presidente Altino. Os clientes que desejam seguir até a estação Osasco, devem utilizar a transferência para a linha 8-Diamante.",
-      "emoji": "🟡"
-    }
-  ],
+  "alertas_territorios": [],
   "ausentes_api": []
 }

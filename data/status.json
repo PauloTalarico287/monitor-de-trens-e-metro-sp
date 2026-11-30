@@ -1,10 +1,10 @@
 {
-  "coletado_em": "2026-11-29T21:00:15.191540-03:00",
+  "coletado_em": "2026-11-29T22:00:13.642062-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
-    "total_com_problema": 4,
-    "total_normal": 10,
-    "territorios_com_alerta": 4
+    "total_com_problema": 3,
+    "total_normal": 11,
+    "territorios_com_alerta": 3
   },
   "problemas": [
     {
@@ -14,7 +14,7 @@
       "operadora": "TIC Trens",
       "status": "Para obras de modernização, os trens circulam por via única em Franco da Rocha, com embarque e desembarque na mesma plataforma. Transferência necessária em Francisco Morato para seguir viagem nos dois sentidos.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T20:54:42.733601-03:00",
+      "verificado_em": "2026-11-29T21:54:50.335901-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -25,7 +25,7 @@
       "operadora": "ViaMobilidade",
       "status": "Devido à manutenção programada os trens da Linha 8-Diamante circulam com maiores intervalos entre as estações Júlio Prestes e Itapevi.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T20:54:42.813511-03:00",
+      "verificado_em": "2026-11-29T21:54:50.823372-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -36,18 +36,7 @@
       "operadora": "ViaMobilidade",
       "status": "Devido à manutenção programada os trens da Linha 9-Esmeralda circulam com maiores intervalos entre as estações Varginha e Osasco.",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T20:54:42.827159-03:00",
-      "emoji": "🟡",
-      "fonte": "API ARTESP"
-    },
-    {
-      "linha_cor": "CORAL",
-      "linha_numero": 11,
-      "linha_nome": "Linha 11-Coral",
-      "operadora": "CPTM",
-      "status": "Devido a problemas técnicos no sistema de energia, os trens não estão circulando entre as estações Corinthians-Itaquera e Palmeiras-Barra Funda. Operação PAESE com o Metrô entre as  Corinthians-Itaquera e Palmeiras-Barra Funda.",
-      "operacao_normal": true,
-      "verificado_em": "2026-11-29T20:54:42.743021-03:00",
+      "verificado_em": "2026-11-29T21:54:50.884061-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -60,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T20:59:55",
+      "verificado_em": "2026-11-29T21:59:55",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T20:59:55",
+      "verificado_em": "2026-11-29T21:59:55",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -82,7 +71,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T20:59:55",
+      "verificado_em": "2026-11-29T21:59:55",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -93,7 +82,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T20:54:42.784583-03:00",
+      "verificado_em": "2026-11-29T21:54:50.677089-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +93,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T20:54:42.796192-03:00",
+      "verificado_em": "2026-11-29T21:54:50.744022-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +104,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-11-29T20:54:42.723353-03:00",
+      "verificado_em": "2026-11-29T21:54:50.215323-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,9 +115,20 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T21:00:15",
+      "verificado_em": "2026-11-29T22:00:13",
       "emoji": "🟢",
       "fonte": "App CPTM"
+    },
+    {
+      "linha_cor": "CORAL",
+      "linha_numero": 11,
+      "linha_nome": "Linha 11-Coral",
+      "operadora": "CPTM",
+      "status": "Operação Normal",
+      "operacao_normal": true,
+      "verificado_em": "2026-11-29T21:54:50.390409-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
     },
     {
       "linha_cor": "SAFIRA",
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T20:54:42.756087-03:00",
+      "verificado_em": "2026-11-29T21:54:50.438333-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-11-29T20:54:42.768839-03:00",
+      "verificado_em": "2026-11-29T21:54:50.562548-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -159,7 +159,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-11-29T20:59:55",
+      "verificado_em": "2026-11-29T21:59:55",
       "emoji": "🟢",
       "fonte": "Painel TIC Trens"
     }
@@ -187,14 +187,6 @@
       "linha_cor": "ESMERALDA",
       "operadora": "ViaMobilidade",
       "status": "Devido à manutenção programada os trens da Linha 9-Esmeralda circulam com maiores intervalos entre as estações Varginha e Osasco.",
-      "emoji": "🟡"
-    },
-    {
-      "territorio": "Suzano",
-      "linha_nome": "Linha 11-Coral",
-      "linha_cor": "CORAL",
-      "operadora": "CPTM",
-      "status": "Devido a problemas técnicos no sistema de energia, os trens não estão circulando entre as estações Corinthians-Itaquera e Palmeiras-Barra Funda. Operação PAESE com o Metrô entre as  Corinthians-Itaquera e Palmeiras-Barra Funda.",
       "emoji": "🟡"
     }
   ],

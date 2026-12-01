@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-01T11:00:22.005891-03:00",
+  "coletado_em": "2026-12-01T12:00:16.367539-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
     "total_com_problema": 2,
@@ -14,7 +14,7 @@
       "operadora": "Linha Uni",
       "status": "Em funcionamento das 10h às 15h.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T10:58:01.471851-03:00",
+      "verificado_em": "2026-12-01T11:53:01.115582-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -25,7 +25,7 @@
       "operadora": "ViaMobilidade",
       "status": "Devido à atividade de manutenção programada, os trens da Linha 8-Diamante circulam com maiores intervalos entre as estações Barueri e Itapevi.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T10:58:01.698818-03:00",
+      "verificado_em": "2026-12-01T11:53:01.197931-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -38,7 +38,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-01T10:59:58",
+      "verificado_em": "2026-12-01T12:00:01",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -49,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-01T10:59:58",
+      "verificado_em": "2026-12-01T12:00:01",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-01T10:59:58",
+      "verificado_em": "2026-12-01T12:00:01",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +71,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T10:58:01.616709-03:00",
+      "verificado_em": "2026-12-01T11:53:01.173155-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -82,7 +82,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T10:58:01.653958-03:00",
+      "verificado_em": "2026-12-01T11:53:01.187348-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -93,7 +93,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T10:58:01.504089-03:00",
+      "verificado_em": "2026-12-01T11:53:01.124935-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +104,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T10:58:01.764616-03:00",
+      "verificado_em": "2026-12-01T11:53:01.207447-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +115,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-01T11:00:15",
+      "verificado_em": "2026-12-01T12:00:15",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -126,7 +126,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T10:58:01.523832-03:00",
+      "verificado_em": "2026-12-01T11:53:01.138487-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T10:58:01.551395-03:00",
+      "verificado_em": "2026-12-01T11:53:01.152239-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T10:58:01.586989-03:00",
+      "verificado_em": "2026-12-01T11:53:01.162220-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -157,11 +157,10 @@
       "linha_numero": 15,
       "linha_nome": "Linha 15-Prata",
       "operadora": "Metro SP",
-      "status": "Operação Normal",
+      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
       "operacao_normal": null,
-      "verificado_em": "2026-12-01T10:59:58",
-      "emoji": "🟢",
-      "fonte": "Painel TIC Trens"
+      "emoji": "⚪",
+      "fonte": "sem retorno da API"
     }
   ],
   "alertas_territorios": [

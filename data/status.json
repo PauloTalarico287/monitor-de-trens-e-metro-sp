@@ -1,31 +1,20 @@
 {
-  "coletado_em": "2026-12-02T10:00:12.911069-03:00",
+  "coletado_em": "2026-12-02T11:00:16.642295-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
-    "total_com_problema": 2,
-    "total_normal": 12,
-    "territorios_com_alerta": 2
+    "total_com_problema": 1,
+    "total_normal": 13,
+    "territorios_com_alerta": 0
   },
   "problemas": [
     {
-      "linha_cor": "CORAL",
-      "linha_numero": 11,
-      "linha_nome": "Linha 11-Coral",
-      "operadora": "CPTM",
-      "status": "Circulação normal.",
+      "linha_cor": "LARANJA",
+      "linha_numero": 6,
+      "linha_nome": "Linha 6-Laranja",
+      "operadora": "Linha Uni",
+      "status": "Em funcionamento das 10h às 15h.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T09:53:01.293565-03:00",
-      "emoji": "🟡",
-      "fonte": "API ARTESP"
-    },
-    {
-      "linha_cor": "SAFIRA",
-      "linha_numero": 12,
-      "linha_nome": "Linha 12-Safira",
-      "operadora": "CPTM",
-      "status": "Circulação normal.",
-      "operacao_normal": true,
-      "verificado_em": "2026-12-02T09:53:01.320177-03:00",
+      "verificado_em": "2026-12-02T10:53:01.506240-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -38,7 +27,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T10:00:06",
+      "verificado_em": "2026-12-02T11:00:13",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -49,7 +38,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T10:00:06",
+      "verificado_em": "2026-12-02T11:00:13",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T10:00:06",
+      "verificado_em": "2026-12-02T11:00:13",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +60,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T09:53:01.390675-03:00",
+      "verificado_em": "2026-12-02T10:53:01.828477-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -82,18 +71,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T09:53:01.429150-03:00",
-      "emoji": "🟢",
-      "fonte": "API ARTESP"
-    },
-    {
-      "linha_cor": "LARANJA",
-      "linha_numero": 6,
-      "linha_nome": "Linha 6-Laranja",
-      "operadora": "Linha Uni",
-      "status": "Operação Encerrada",
-      "operacao_normal": false,
-      "verificado_em": "2026-12-02T09:53:01.182140-03:00",
+      "verificado_em": "2026-12-02T10:53:01.884935-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +82,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T09:53:01.247259-03:00",
+      "verificado_em": "2026-12-02T10:53:01.572070-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +93,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T09:53:01.472431-03:00",
+      "verificado_em": "2026-12-02T10:53:01.927790-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +104,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T09:53:01.506947-03:00",
+      "verificado_em": "2026-12-02T10:53:01.956639-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -137,9 +115,31 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T10:00:03",
+      "verificado_em": "2026-12-02T11:00:18",
       "emoji": "🟢",
       "fonte": "App CPTM"
+    },
+    {
+      "linha_cor": "CORAL",
+      "linha_numero": 11,
+      "linha_nome": "Linha 11-Coral",
+      "operadora": "CPTM",
+      "status": "Operação Normal",
+      "operacao_normal": true,
+      "verificado_em": "2026-12-02T10:53:01.614523-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
+    },
+    {
+      "linha_cor": "SAFIRA",
+      "linha_numero": 12,
+      "linha_nome": "Linha 12-Safira",
+      "operadora": "CPTM",
+      "status": "Operação Normal",
+      "operacao_normal": true,
+      "verificado_em": "2026-12-02T10:53:01.702101-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
     },
     {
       "linha_cor": "JADE",
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T09:53:01.348219-03:00",
+      "verificado_em": "2026-12-02T10:53:01.775057-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -157,30 +157,12 @@
       "linha_numero": 15,
       "linha_nome": "Linha 15-Prata",
       "operadora": "Metro SP",
-      "status": "Operação Normal",
+      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T10:00:03",
-      "emoji": "🟢",
-      "fonte": "Painel TIC Trens"
+      "emoji": "⚪",
+      "fonte": "sem retorno da API"
     }
   ],
-  "alertas_territorios": [
-    {
-      "territorio": "Suzano",
-      "linha_nome": "Linha 11-Coral",
-      "linha_cor": "CORAL",
-      "operadora": "CPTM",
-      "status": "Circulação normal.",
-      "emoji": "🟡"
-    },
-    {
-      "territorio": "Itaim Paulista",
-      "linha_nome": "Linha 12-Safira",
-      "linha_cor": "SAFIRA",
-      "operadora": "CPTM",
-      "status": "Circulação normal.",
-      "emoji": "🟡"
-    }
-  ],
+  "alertas_territorios": [],
   "ausentes_api": []
 }

@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-01T22:00:12.585511-03:00",
+  "coletado_em": "2026-12-01T23:00:17.534817-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
     "total_com_problema": 2,
@@ -14,7 +14,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T21:53:01.578279-03:00",
+      "verificado_em": "2026-12-01T22:53:01.124953-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -23,9 +23,9 @@
       "linha_numero": 12,
       "linha_nome": "Linha 12-Safira",
       "operadora": "CPTM",
-      "status": "Devido a intercorrência no material rodante, os trens da Linha 12-Safira estão circulando com intervalos maiores entre as estações Brás e Tatuapé.",
+      "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T21:53:01.605448-03:00",
+      "verificado_em": "2026-12-01T22:53:01.141925-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -36,30 +36,33 @@
       "linha_numero": 1,
       "linha_nome": "Linha 1-Azul",
       "operadora": "Metro SP",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-12-01T23:00:36",
+      "emoji": "🟢",
+      "fonte": "App CPTM"
     },
     {
       "linha_cor": "VERDE",
       "linha_numero": 2,
       "linha_nome": "Linha 2-Verde",
       "operadora": "Metro SP",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-12-01T23:00:36",
+      "emoji": "🟢",
+      "fonte": "App CPTM"
     },
     {
       "linha_cor": "VERMELHA",
       "linha_numero": 3,
       "linha_nome": "Linha 3-Vermelha",
       "operadora": "Metro SP",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-12-01T23:00:36",
+      "emoji": "🟢",
+      "fonte": "App CPTM"
     },
     {
       "linha_cor": "AMARELA",
@@ -68,7 +71,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T21:53:01.678671-03:00",
+      "verificado_em": "2026-12-01T22:53:01.176387-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -79,7 +82,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T21:53:01.711022-03:00",
+      "verificado_em": "2026-12-01T22:53:01.191055-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -90,7 +93,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-12-01T21:53:01.539528-03:00",
+      "verificado_em": "2026-12-01T22:53:01.094045-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -101,7 +104,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T21:53:01.558627-03:00",
+      "verificado_em": "2026-12-01T22:53:01.108520-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -112,7 +115,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T21:53:01.744976-03:00",
+      "verificado_em": "2026-12-01T22:53:01.202488-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -123,7 +126,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T21:53:01.786999-03:00",
+      "verificado_em": "2026-12-01T22:53:01.217923-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -132,10 +135,11 @@
       "linha_numero": 10,
       "linha_nome": "Linha 10-Turquesa",
       "operadora": "CPTM",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-12-01T23:00:34",
+      "emoji": "🟢",
+      "fonte": "App CPTM"
     },
     {
       "linha_cor": "JADE",
@@ -144,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-01T21:53:01.647797-03:00",
+      "verificado_em": "2026-12-01T22:53:01.159396-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -173,7 +177,7 @@
       "linha_nome": "Linha 12-Safira",
       "linha_cor": "SAFIRA",
       "operadora": "CPTM",
-      "status": "Devido a intercorrência no material rodante, os trens da Linha 12-Safira estão circulando com intervalos maiores entre as estações Brás e Tatuapé.",
+      "status": "Circulação normal.",
       "emoji": "🟡"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-02T14:00:12.478494-03:00",
+  "coletado_em": "2026-12-02T15:00:12.428743-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
     "total_com_problema": 1,
@@ -14,7 +14,7 @@
       "operadora": "Linha Uni",
       "status": "Em funcionamento das 10h às 15h.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T13:53:01.262274-03:00",
+      "verificado_em": "2026-12-02T14:53:01.454619-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -27,7 +27,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T13:59:59",
+      "verificado_em": "2026-12-02T15:00:01",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -38,7 +38,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T13:59:59",
+      "verificado_em": "2026-12-02T15:00:01",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -49,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T13:59:59",
+      "verificado_em": "2026-12-02T15:00:01",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +60,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T13:53:01.564848-03:00",
+      "verificado_em": "2026-12-02T14:53:01.510893-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -71,7 +71,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T13:53:01.584828-03:00",
+      "verificado_em": "2026-12-02T14:53:01.520140-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -82,7 +82,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T13:53:01.322833-03:00",
+      "verificado_em": "2026-12-02T14:53:01.465140-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -93,7 +93,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T13:53:01.624065-03:00",
+      "verificado_em": "2026-12-02T14:53:01.528974-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +104,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T13:53:01.661337-03:00",
+      "verificado_em": "2026-12-02T14:53:01.538545-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +115,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T14:00:02",
+      "verificado_em": "2026-12-02T15:00:02",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -126,7 +126,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T13:53:01.371761-03:00",
+      "verificado_em": "2026-12-02T14:53:01.476675-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T13:53:01.425382-03:00",
+      "verificado_em": "2026-12-02T14:53:01.493796-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T13:53:01.519470-03:00",
+      "verificado_em": "2026-12-02T14:53:01.502763-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },

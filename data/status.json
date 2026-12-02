@@ -1,23 +1,12 @@
 {
-  "coletado_em": "2026-12-02T06:00:32.485709-03:00",
+  "coletado_em": "2026-12-02T07:00:13.392466-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
-    "total_com_problema": 3,
-    "total_normal": 11,
-    "territorios_com_alerta": 4
+    "total_com_problema": 2,
+    "total_normal": 12,
+    "territorios_com_alerta": 2
   },
   "problemas": [
-    {
-      "linha_cor": "ESMERALDA",
-      "linha_numero": 9,
-      "linha_nome": "Linha 9-Esmeralda",
-      "operadora": "ViaMobilidade",
-      "status": "Devido ao descarrilamento de um veículo de manutenção entre as estações Bruno Covas Mendes Vila Natal e Grajaú, a circulação de trens ocorre com maiores intervalos na linha 9-Esmeralda. Ônibus da operação PAESE foi acionado para reforçar o atendimento nas estações Varginha, Mendes Vila Natal e Grajaú.\r\n",
-      "operacao_normal": false,
-      "verificado_em": "2026-12-02T05:58:01.971941-03:00",
-      "emoji": "🟡",
-      "fonte": "API ARTESP"
-    },
     {
       "linha_cor": "CORAL",
       "linha_numero": 11,
@@ -25,7 +14,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T05:58:01.577007-03:00",
+      "verificado_em": "2026-12-02T06:58:01.494842-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -36,7 +25,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T05:58:01.606166-03:00",
+      "verificado_em": "2026-12-02T06:58:01.555298-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -49,7 +38,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T06:00:13",
+      "verificado_em": "2026-12-02T06:59:35",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T06:00:13",
+      "verificado_em": "2026-12-02T06:59:35",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T06:00:13",
+      "verificado_em": "2026-12-02T06:59:35",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -82,7 +71,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T05:58:01.671487-03:00",
+      "verificado_em": "2026-12-02T06:58:01.713182-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -93,7 +82,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T05:58:01.754611-03:00",
+      "verificado_em": "2026-12-02T06:58:01.811966-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +93,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-12-02T05:58:01.522309-03:00",
+      "verificado_em": "2026-12-02T06:58:01.340832-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +104,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T05:58:01.542900-03:00",
+      "verificado_em": "2026-12-02T06:58:01.419942-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +115,18 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T05:58:01.888612-03:00",
+      "verificado_em": "2026-12-02T06:58:01.892394-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
+    },
+    {
+      "linha_cor": "ESMERALDA",
+      "linha_numero": 9,
+      "linha_nome": "Linha 9-Esmeralda",
+      "operadora": "ViaMobilidade",
+      "status": "Operação Normal",
+      "operacao_normal": true,
+      "verificado_em": "2026-12-02T06:58:01.962969-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T06:00:35",
+      "verificado_em": "2026-12-02T07:00:02",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T05:58:01.632958-03:00",
+      "verificado_em": "2026-12-02T06:58:01.641908-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -157,30 +157,13 @@
       "linha_numero": 15,
       "linha_nome": "Linha 15-Prata",
       "operadora": "Metro SP",
-      "status": "Operação Normal",
+      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T06:00:03",
-      "emoji": "🟢",
-      "fonte": "Painel TIC Trens"
+      "emoji": "⚪",
+      "fonte": "sem retorno da API"
     }
   ],
   "alertas_territorios": [
-    {
-      "territorio": "Osasco",
-      "linha_nome": "Linha 9-Esmeralda",
-      "linha_cor": "ESMERALDA",
-      "operadora": "ViaMobilidade",
-      "status": "Devido ao descarrilamento de um veículo de manutenção entre as estações Bruno Covas Mendes Vila Natal e Grajaú, a circulação de trens ocorre com maiores intervalos na linha 9-Esmeralda. Ônibus da operação PAESE foi acionado para reforçar o atendimento nas estações Varginha, Mendes Vila Natal e Grajaú.\r\n",
-      "emoji": "🟡"
-    },
-    {
-      "territorio": "Grajau",
-      "linha_nome": "Linha 9-Esmeralda",
-      "linha_cor": "ESMERALDA",
-      "operadora": "ViaMobilidade",
-      "status": "Devido ao descarrilamento de um veículo de manutenção entre as estações Bruno Covas Mendes Vila Natal e Grajaú, a circulação de trens ocorre com maiores intervalos na linha 9-Esmeralda. Ônibus da operação PAESE foi acionado para reforçar o atendimento nas estações Varginha, Mendes Vila Natal e Grajaú.\r\n",
-      "emoji": "🟡"
-    },
     {
       "territorio": "Suzano",
       "linha_nome": "Linha 11-Coral",

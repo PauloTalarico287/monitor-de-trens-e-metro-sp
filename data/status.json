@@ -1,23 +1,12 @@
 {
-  "coletado_em": "2026-12-02T09:00:14.711281-03:00",
+  "coletado_em": "2026-12-02T10:00:12.911069-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
-    "total_com_problema": 3,
-    "total_normal": 11,
-    "territorios_com_alerta": 4
+    "total_com_problema": 2,
+    "total_normal": 12,
+    "territorios_com_alerta": 2
   },
   "problemas": [
-    {
-      "linha_cor": "LILAS",
-      "linha_numero": 5,
-      "linha_nome": "Linha 5-Lilas",
-      "operadora": "ViaMobilidade",
-      "status": "Devido a uma ocorrência no sistema de sinalização na região de Giovanni Gronchi, estamos operando com maior tempo de parada e velocidade reduzida entre as estações Santo Amaro e Giovanni Gronchi.",
-      "operacao_normal": false,
-      "verificado_em": "2026-12-02T08:58:01.128216-03:00",
-      "emoji": "🟡",
-      "fonte": "API ARTESP"
-    },
     {
       "linha_cor": "CORAL",
       "linha_numero": 11,
@@ -25,7 +14,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T08:58:01.081953-03:00",
+      "verificado_em": "2026-12-02T09:53:01.293565-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     },
@@ -36,7 +25,7 @@
       "operadora": "CPTM",
       "status": "Circulação normal.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T08:58:01.093524-03:00",
+      "verificado_em": "2026-12-02T09:53:01.320177-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -49,7 +38,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T09:00:15",
+      "verificado_em": "2026-12-02T10:00:06",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +49,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T09:00:15",
+      "verificado_em": "2026-12-02T10:00:06",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -71,7 +60,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T09:00:15",
+      "verificado_em": "2026-12-02T10:00:06",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -82,7 +71,18 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T08:58:01.114073-03:00",
+      "verificado_em": "2026-12-02T09:53:01.390675-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
+    },
+    {
+      "linha_cor": "LILAS",
+      "linha_numero": 5,
+      "linha_nome": "Linha 5-Lilas",
+      "operadora": "ViaMobilidade",
+      "status": "Operação Normal",
+      "operacao_normal": true,
+      "verificado_em": "2026-12-02T09:53:01.429150-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -93,7 +93,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-12-02T08:58:01.053058-03:00",
+      "verificado_em": "2026-12-02T09:53:01.182140-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +104,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T08:58:01.069898-03:00",
+      "verificado_em": "2026-12-02T09:53:01.247259-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +115,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T08:58:01.139670-03:00",
+      "verificado_em": "2026-12-02T09:53:01.472431-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +126,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T08:58:01.149714-03:00",
+      "verificado_em": "2026-12-02T09:53:01.506947-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -137,7 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-02T09:00:16",
+      "verificado_em": "2026-12-02T10:00:03",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -148,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T08:58:01.104089-03:00",
+      "verificado_em": "2026-12-02T09:53:01.348219-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -157,29 +157,14 @@
       "linha_numero": 15,
       "linha_nome": "Linha 15-Prata",
       "operadora": "Metro SP",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-12-02T10:00:03",
+      "emoji": "🟢",
+      "fonte": "Painel TIC Trens"
     }
   ],
   "alertas_territorios": [
-    {
-      "territorio": "Capao Redondo",
-      "linha_nome": "Linha 5-Lilas",
-      "linha_cor": "LILAS",
-      "operadora": "ViaMobilidade",
-      "status": "Devido a uma ocorrência no sistema de sinalização na região de Giovanni Gronchi, estamos operando com maior tempo de parada e velocidade reduzida entre as estações Santo Amaro e Giovanni Gronchi.",
-      "emoji": "🟡"
-    },
-    {
-      "territorio": "Paraisopolis",
-      "linha_nome": "Linha 5-Lilas",
-      "linha_cor": "LILAS",
-      "operadora": "ViaMobilidade",
-      "status": "Devido a uma ocorrência no sistema de sinalização na região de Giovanni Gronchi, estamos operando com maior tempo de parada e velocidade reduzida entre as estações Santo Amaro e Giovanni Gronchi.",
-      "emoji": "🟡"
-    },
     {
       "territorio": "Suzano",
       "linha_nome": "Linha 11-Coral",

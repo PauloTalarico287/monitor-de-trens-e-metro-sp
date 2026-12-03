@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-03T13:00:19.756662-03:00",
+  "coletado_em": "2026-12-03T14:00:16.505871-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
     "total_com_problema": 1,
@@ -14,7 +14,7 @@
       "operadora": "Linha Uni",
       "status": "Em funcionamento das 10h às 15h.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T12:53:00.887115-03:00",
+      "verificado_em": "2026-12-03T13:53:01.397166-03:00",
       "emoji": "🟡",
       "fonte": "API ARTESP"
     }
@@ -57,7 +57,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T12:53:00.967128-03:00",
+      "verificado_em": "2026-12-03T13:53:01.496037-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -68,7 +68,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T12:53:00.977719-03:00",
+      "verificado_em": "2026-12-03T13:53:01.508308-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -79,7 +79,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T12:53:00.901326-03:00",
+      "verificado_em": "2026-12-03T13:53:01.419080-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -90,7 +90,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T12:53:00.987495-03:00",
+      "verificado_em": "2026-12-03T13:53:01.520509-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -101,7 +101,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T12:53:00.998733-03:00",
+      "verificado_em": "2026-12-03T13:53:01.536672-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -122,7 +122,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T12:53:00.918542-03:00",
+      "verificado_em": "2026-12-03T13:53:01.436279-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -133,7 +133,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T12:53:00.936114-03:00",
+      "verificado_em": "2026-12-03T13:53:01.449736-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -144,7 +144,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T12:53:00.952968-03:00",
+      "verificado_em": "2026-12-03T13:53:01.473288-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },

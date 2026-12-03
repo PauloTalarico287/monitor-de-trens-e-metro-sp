@@ -1,42 +1,57 @@
 {
-  "coletado_em": "2026-12-02T23:00:17.405101-03:00",
+  "coletado_em": "2026-12-03T05:00:18.829447-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
-    "total_com_problema": 0,
-    "total_normal": 14,
-    "territorios_com_alerta": 0
+    "total_com_problema": 1,
+    "total_normal": 13,
+    "territorios_com_alerta": 1
   },
-  "problemas": [],
+  "problemas": [
+    {
+      "linha_cor": "SAFIRA",
+      "linha_numero": 12,
+      "linha_nome": "Linha 12-Safira",
+      "operadora": "CPTM",
+      "status": "Por motivo de problemas técnicos nos equipamentos de via, os trens da Linha 12-Safira estão circulando com intervalos maiores entre as estações Calmon Viana e Itaquaquecetuba.",
+      "operacao_normal": true,
+      "verificado_em": "2026-12-03T04:53:01.617083-03:00",
+      "emoji": "🟡",
+      "fonte": "API ARTESP"
+    }
+  ],
   "normais": [
     {
       "linha_cor": "AZUL",
       "linha_numero": 1,
       "linha_nome": "Linha 1-Azul",
       "operadora": "Metro SP",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-12-03T05:00:03",
+      "emoji": "🟢",
+      "fonte": "App CPTM"
     },
     {
       "linha_cor": "VERDE",
       "linha_numero": 2,
       "linha_nome": "Linha 2-Verde",
       "operadora": "Metro SP",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-12-03T05:00:03",
+      "emoji": "🟢",
+      "fonte": "App CPTM"
     },
     {
       "linha_cor": "VERMELHA",
       "linha_numero": 3,
       "linha_nome": "Linha 3-Vermelha",
       "operadora": "Metro SP",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-12-03T05:00:03",
+      "emoji": "🟢",
+      "fonte": "App CPTM"
     },
     {
       "linha_cor": "AMARELA",
@@ -45,7 +60,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T22:58:02.411406-03:00",
+      "verificado_em": "2026-12-03T04:53:01.674114-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -56,7 +71,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T22:58:02.523135-03:00",
+      "verificado_em": "2026-12-03T04:53:01.696600-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -67,7 +82,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-12-02T22:58:01.883035-03:00",
+      "verificado_em": "2026-12-03T04:53:01.527013-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -78,7 +93,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T22:58:01.983457-03:00",
+      "verificado_em": "2026-12-03T04:53:01.554631-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -89,7 +104,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T22:58:02.653206-03:00",
+      "verificado_em": "2026-12-03T04:53:01.717582-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -100,7 +115,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T22:58:02.737716-03:00",
+      "verificado_em": "2026-12-03T04:53:01.740765-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -109,10 +124,11 @@
       "linha_numero": 10,
       "linha_nome": "Linha 10-Turquesa",
       "operadora": "CPTM",
-      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
+      "status": "Operação Normal",
       "operacao_normal": null,
-      "emoji": "⚪",
-      "fonte": "sem retorno da API"
+      "verificado_em": "2026-12-03T05:00:20",
+      "emoji": "🟢",
+      "fonte": "App CPTM"
     },
     {
       "linha_cor": "CORAL",
@@ -121,18 +137,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T22:58:02.161368-03:00",
-      "emoji": "🟢",
-      "fonte": "API ARTESP"
-    },
-    {
-      "linha_cor": "SAFIRA",
-      "linha_numero": 12,
-      "linha_nome": "Linha 12-Safira",
-      "operadora": "CPTM",
-      "status": "Operação Normal",
-      "operacao_normal": true,
-      "verificado_em": "2026-12-02T22:58:02.217144-03:00",
+      "verificado_em": "2026-12-03T04:53:01.585038-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -143,7 +148,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-02T22:58:02.362526-03:00",
+      "verificado_em": "2026-12-03T04:53:01.648000-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -158,6 +163,15 @@
       "fonte": "sem retorno da API"
     }
   ],
-  "alertas_territorios": [],
+  "alertas_territorios": [
+    {
+      "territorio": "Itaim Paulista",
+      "linha_nome": "Linha 12-Safira",
+      "linha_cor": "SAFIRA",
+      "operadora": "CPTM",
+      "status": "Por motivo de problemas técnicos nos equipamentos de via, os trens da Linha 12-Safira estão circulando com intervalos maiores entre as estações Calmon Viana e Itaquaquecetuba.",
+      "emoji": "🟡"
+    }
+  ],
   "ausentes_api": []
 }

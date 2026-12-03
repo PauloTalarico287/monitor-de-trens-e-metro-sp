@@ -1,24 +1,12 @@
 {
-  "coletado_em": "2026-12-03T09:00:22.497104-03:00",
+  "coletado_em": "2026-12-03T10:00:13.538385-03:00",
   "fonte": "API ARTESP + app da CPTM + painel TIC Trens",
   "resumo": {
-    "total_com_problema": 1,
-    "total_normal": 13,
-    "territorios_com_alerta": 1
+    "total_com_problema": 0,
+    "total_normal": 14,
+    "territorios_com_alerta": 0
   },
-  "problemas": [
-    {
-      "linha_cor": "SAFIRA",
-      "linha_numero": 12,
-      "linha_nome": "Linha 12-Safira",
-      "operadora": "CPTM",
-      "status": "Por motivo de problemas técnicos nos equipamentos de via, os trens da Linha 12-Safira estão circulando com intervalos maiores entre as estações Calmon Viana e Itaquaquecetuba.",
-      "operacao_normal": true,
-      "verificado_em": "2026-12-03T08:53:01.444708-03:00",
-      "emoji": "🟡",
-      "fonte": "API ARTESP"
-    }
-  ],
+  "problemas": [],
   "normais": [
     {
       "linha_cor": "AZUL",
@@ -27,7 +15,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-03T09:00:19",
+      "verificado_em": "2026-12-03T10:00:40",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -38,7 +26,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-03T09:00:19",
+      "verificado_em": "2026-12-03T10:00:40",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -49,7 +37,7 @@
       "operadora": "Metro SP",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-03T09:00:19",
+      "verificado_em": "2026-12-03T10:00:40",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -60,7 +48,7 @@
       "operadora": "Motiva",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T08:53:01.472354-03:00",
+      "verificado_em": "2026-12-03T09:53:00.884561-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -71,7 +59,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T08:53:01.487129-03:00",
+      "verificado_em": "2026-12-03T09:53:00.894830-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -82,7 +70,7 @@
       "operadora": "Linha Uni",
       "status": "Operação Encerrada",
       "operacao_normal": false,
-      "verificado_em": "2026-12-03T08:53:01.354322-03:00",
+      "verificado_em": "2026-12-03T09:53:00.829017-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -93,7 +81,7 @@
       "operadora": "TIC Trens",
       "status": "Linha opera normalmente em toda sua extensão.",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T08:53:01.399420-03:00",
+      "verificado_em": "2026-12-03T09:53:00.840530-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -104,7 +92,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T08:53:01.500684-03:00",
+      "verificado_em": "2026-12-03T09:53:00.904920-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -115,7 +103,7 @@
       "operadora": "ViaMobilidade",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T08:53:01.513859-03:00",
+      "verificado_em": "2026-12-03T09:53:00.917730-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -126,7 +114,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": null,
-      "verificado_em": "2026-12-03T09:00:16",
+      "verificado_em": "2026-12-03T10:00:30",
       "emoji": "🟢",
       "fonte": "App CPTM"
     },
@@ -137,7 +125,18 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T08:53:01.433298-03:00",
+      "verificado_em": "2026-12-03T09:53:00.852373-03:00",
+      "emoji": "🟢",
+      "fonte": "API ARTESP"
+    },
+    {
+      "linha_cor": "SAFIRA",
+      "linha_numero": 12,
+      "linha_nome": "Linha 12-Safira",
+      "operadora": "CPTM",
+      "status": "Operação Normal",
+      "operacao_normal": true,
+      "verificado_em": "2026-12-03T09:53:00.864902-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -148,7 +147,7 @@
       "operadora": "CPTM",
       "status": "Operação Normal",
       "operacao_normal": true,
-      "verificado_em": "2026-12-03T08:53:01.459169-03:00",
+      "verificado_em": "2026-12-03T09:53:00.874023-03:00",
       "emoji": "🟢",
       "fonte": "API ARTESP"
     },
@@ -157,22 +156,12 @@
       "linha_numero": 15,
       "linha_nome": "Linha 15-Prata",
       "operadora": "Metro SP",
-      "status": "Operação Normal",
+      "status": "Status indisponível nas fontes automáticas. Consulte o site do Metrô SP (metro.sp.gov.br).",
       "operacao_normal": null,
-      "verificado_em": "2026-12-03T09:00:08",
-      "emoji": "🟢",
-      "fonte": "Painel TIC Trens"
+      "emoji": "⚪",
+      "fonte": "sem retorno da API"
     }
   ],
-  "alertas_territorios": [
-    {
-      "territorio": "Itaim Paulista",
-      "linha_nome": "Linha 12-Safira",
-      "linha_cor": "SAFIRA",
-      "operadora": "CPTM",
-      "status": "Por motivo de problemas técnicos nos equipamentos de via, os trens da Linha 12-Safira estão circulando com intervalos maiores entre as estações Calmon Viana e Itaquaquecetuba.",
-      "emoji": "🟡"
-    }
-  ],
+  "alertas_territorios": [],
   "ausentes_api": []
 }
